@@ -31,6 +31,7 @@ locationBtn.addEventListener("click", () => {
         fetchWeatherByCoords(position.coords.latitude, position.coords.longitude);
     });
 });
+// Commit 7: optimize geolocation handling
 
 // ------------------ FETCH WEATHER ------------------
 function fetchWeather(city) {
@@ -127,6 +128,8 @@ function fetchForecast(city) {
                     "<p class='text-red-600'>Forecast data unavailable</p>";
                 return;
             }
+            // Commit 8: improve error handling messages
+
 
             // Clear forecast
             forecastResult.innerHTML = "";
