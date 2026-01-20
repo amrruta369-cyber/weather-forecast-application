@@ -22,6 +22,7 @@ HTML, Tailwind CSS, and JavaScript.
 1. Clone the repository
 2. Open index.html in browser
 3. Enter city name or use current location
+4. For better experience, open the project using VS Code Live Server
 
 ## Author
 Amruta Patil
