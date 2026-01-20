@@ -103,7 +103,7 @@ function renderToday(data) {
     }
 }
 
-// ------------------ FORECAST ------------------
+
 // ------------------ FORECAST ------------------
 function fetchForecast(city) {
     forecastResult.innerHTML = "";
@@ -128,7 +128,8 @@ function fetchForecast(city) {
                     "<p class='text-red-600'>Forecast data unavailable</p>";
                 return;
             }
-            // Commit 8: improve error handling messages
+            // Commit 9: forecast section structure
+
 
 
             // Clear forecast
@@ -161,7 +162,7 @@ function fetchForecast(city) {
 function showError(msg) {
     weatherResult.innerHTML = `<p class="text-red-600 font-bold">${msg}</p>`;
 }
-
+// Commit 8: improve error handling messages
 // ------------------ RECENT CITIES ------------------
 function saveCity(city) {
     let cities = JSON.parse(localStorage.getItem("cities")) || [];
