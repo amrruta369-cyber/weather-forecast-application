@@ -17,6 +17,7 @@ HTML, Tailwind CSS, and JavaScript.
 - Tailwind CSS
 - JavaScript
 - OpenWeatherMap API
+Note: OpenWeatherMap API key is required to run this project properly
 
 ## How to Run
 1. Clone the repository
