@@ -210,8 +210,8 @@ unitToggle.addEventListener("click", () => {
         fetchWeather(city);
     }
 });
-
+// Code refactoring notes for future enhancements
 
 // Load recent cities on refresh
 renderDropdown();
-// Commit 6: improve city search readability
+//  improve city search readability
