@@ -210,3 +210,4 @@ unitToggle.addEventListener("click", () => {
 
 // Load recent cities on refresh
 renderDropdown();
+// Commit 6: improve city search readability
