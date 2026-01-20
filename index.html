@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather Forecast App</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body class="min-h-screen flex items-center justify-center p-4">
+    <div class="stars"></div>
+    <div
+      class="w-full max-w-4xl bg-white/30 backdrop-blur-xl rounded-2xl shadow-2xl p-6"
+    >
+      <h1 class="text-3xl font-bold text-center text-white mb-6">
+        🌤 Weather Forecast Dashboard
+      </h1>
+
+      <!-- Search Section -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
+        <input
+          id="cityInput"
+          type="text"
+          placeholder="Enter city name"
+          class="p-3 rounded-lg outline-none focus:ring-2 ring-blue-400"
+        />
+
+        <button
+          id="searchBtn"
+          class="bg-blue-600 text-white rounded-lg p-3 hover:bg-blue-700 active:scale-95 transition"
+        >
+          🔍 Search
+        </button>
+
+        <button
+          id="locationBtn"
+          class="bg-green-600 text-white rounded-lg p-3 hover:bg-green-700 active:scale-95 transition"
+        >
+          📍 Current Location
+        </button>
+      </div>
+
+      <!-- Recent Cities -->
+      <select
+        id="recentCities"
+        class="hidden w-full p-3 rounded-lg mb-4"
+      ></select>
+
+      <!-- Today Weather -->
+      <div id="weatherResult" class="mb-6 fade-in"></div>
+
+      <!-- Unit Toggle -->
+      <div class="text-center mb-6">
+        <button
+          id="unitToggle"
+          class="bg-white/80 px-5 py-2 rounded-full hover:bg-white transition shadow"
+        >
+          🌡 Toggle °C / °F
+        </button>
+      </div>
+
+      <!-- Forecast -->
+      <h2 class="text-white text-xl font-semibold mb-3 text-center">
+        📅 5-Day Forecast
+      </h2>
+
+      <div
+        id="forecastResult"
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-4"
+      ></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
