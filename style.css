@@ -1,0 +1,52 @@
+
+      /* Animated gradient background */
+body {
+  background: linear-gradient(120deg, #1475eb, #a02b74, #2e9e02);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  overflow-x: hidden;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Fade animation */
+.fade-in {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🌟 STARS BACKGROUND */
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ background-image: url("./images/stars.png");
+
+  background-repeat: repeat;
+  animation: moveStars 60s linear infinite;
+  z-index: -2;
+  opacity: 0.6;
+  pointer-events: none;
+  
+}
+
+@keyframes moveStars {
+  from { background-position: 0 0; }
+  to { background-position: -1000px 1000px; }
+}
